@@ -1,0 +1,9 @@
+import React from 'react'
+
+export default function Title({ children }) {
+    return (
+        <h1 className="text-center text-2xl underline-offset-8 mb-10 ">
+            {children}
+        </h1>
+    )
+}
